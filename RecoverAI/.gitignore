@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+*.so
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# Database
+database/*.db
+database/*.sqlite
+database/*.db-journal
+
+# ML / Models
+trained_models/*.joblib
+trained_models/*.pkl
+data/processed/*
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+frontend/*.local
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Logs
+*.log
+logs/
